@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASM_Part2", "ASM_Part2.csproj", "{B83C69A3-F342-4AB4-B274-7DF700B05D06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B83C69A3-F342-4AB4-B274-7DF700B05D06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B83C69A3-F342-4AB4-B274-7DF700B05D06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B83C69A3-F342-4AB4-B274-7DF700B05D06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B83C69A3-F342-4AB4-B274-7DF700B05D06}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {49F67F74-3992-4F71-83C3-2A7C452C44AF}
+	EndGlobalSection
+EndGlobal
